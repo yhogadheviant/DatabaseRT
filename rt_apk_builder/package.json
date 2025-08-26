@@ -1,0 +1,9 @@
+{
+  "name": "rt-cordova-wrapper",
+  "version": "1.0.0",
+  "description": "Cordova wrapper project for RT Database PWA",
+  "scripts": {
+    "prepare": "echo 'Run cordova platform add android && cordova build android'"
+  },
+  "dependencies": {}
+}

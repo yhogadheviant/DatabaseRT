@@ -1,0 +1,16 @@
+
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="id.rt.app" version="1.0.0" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
+  <name>Database RT - Iuran</name>
+  <description>Aplikasi Database Warga & Iuran RT (wrapped PWA)</description>
+  <author email="admin@example.com" href="http://example.com">RT Admin</author>
+  <content src="index.html" />
+  <preference name="AndroidLaunchMode" value="singleTask" />
+  <preference name="DisallowOverscroll" value="true" />
+  <preference name="android-minSdkVersion" value="21" />
+  <platform name="android">
+    <allow-intent href="http://*/*" />
+    <allow-intent href="https://*/*" />
+  </platform>
+  <access origin="*" />
+</widget>

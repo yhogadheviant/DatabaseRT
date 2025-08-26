@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aplikasi Database Warga & Iuran RT - Siap Pakai</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Database Warga & Iuran RT</h1>
+    <div id="userArea">
+      <button id="loginBtn">Login</button>
+      <button id="lockBtn" style="display:none">Logout</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="card" id="settings">
+      <h2>Pengaturan</h2>
+      <label>Nominal iuran per KK (Rp): <input id="feeAmount" type="number" value="50000"></label>
+      <label>Admin Password: <input id="adminPass" type="password" placeholder="isi lalu simpan"></label>
+      <button id="saveSettings">Simpan Pengaturan</button>
+    </section>
+
+    <section class="card" id="residentSection">
+      <h2>Data Warga</h2>
+      <div class="form-row">
+        <input id="searchInput" placeholder="Cari nama / NIK / alamat">
+        <button id="newResidentBtn">Tambah Warga</button>
+      </div>
+      <div id="residentList"></div>
+    </section>
+
+    <section class="card" id="duesSection">
+      <h2>Iuran Bulanan</h2>
+      <div class="form-row">
+        <input id="monthPicker" type="month">
+        <button id="viewDuesBtn">Lihat Status Bulan</button>
+        <button id="payAllBtn">Bayar Semua (tanda masuk)</button>
+      </div>
+      <div id="duesList"></div>
+    </section>
+
+    <section class="card" id="reports">
+      <h2>Laporan & Export</h2>
+      <button id="reportSummaryBtn">Tampilkan Ringkasan</button>
+      <button id="arrearsReportBtn">Laporan Tunggakan per KK</button>
+      <button id="notifyBtn">Kirim Notifikasi (perangkat ini)</button>
+      <button id="exportCsvBtn">Export CSV</button>
+      <div id="reportArea"></div>
+    </section>
+  </main>
+
+  <!-- Resident Modal -->
+  <div id="modal" class="modal" style="display:none">
+    <div class="modal-content">
+      <h3 id="modalTitle">Tambah Warga</h3>
+      <label>Nama: <input id="r_name"></label>
+      <label>NIK: <input id="r_nik"></label>
+      <label>No KK: <input id="r_kk"></label>
+      <label>Alamat: <input id="r_address"></label>
+      <label>No HP: <input id="r_phone"></label>
+      <label>Pekerjaan: <input id="r_job"></label>
+      <div class="form-row">
+        <button id="saveResidentBtn">Simpan</button>
+        <button id="cancelResidentBtn">Batal</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <small>Versi PWA - Offline-ready. Buat oleh ChatGPT untuk RT Anda.</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
